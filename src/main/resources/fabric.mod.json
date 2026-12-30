@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "id": "tra_client",
+  "version": "${version}",
+  "name": "Tra Client",
+  "description": "A lightweight client-side Minecraft PvP and HUD utility starter.",
+  "authors": ["Tra"],
+  "environment": "client",
+  "entrypoints": {
+    "client": ["dev.tra.client.TraClient"]
+  },
+  "depends": {
+    "fabricloader": ">=0.18.0",
+    "minecraft": "1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
